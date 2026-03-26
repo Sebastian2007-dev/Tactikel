@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Xcom.AssetProcessor/Xcom.AssetProcessor.csproj" />
+    <Project Path="src/Xcom.Engine/Xcom.Engine.csproj" />
+    <Project Path="src/Xcom.Game/Xcom.Game.csproj" />
+  </Folder>
+</Solution>

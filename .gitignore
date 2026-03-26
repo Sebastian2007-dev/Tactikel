@@ -1,0 +1,15 @@
+﻿################################################################################
+# Diese .gitignore-Datei wurde von Microsoft(R) Visual Studio automatisch erstellt.
+################################################################################
+
+/src/Xcom.AssetProcessor/bin/Debug/net10.0
+/src/Xcom.AssetProcessor/obj
+/src/Xcom.Engine/bin
+/src/Xcom.Engine/obj
+/src/Xcom.Game/bin
+/src/Xcom.Game/obj
+/.claude
+/.dotnet
+/.build-temp/xcom-game
+/.vs/Xcom.slnx/FileContentIndex
+/assets/data
